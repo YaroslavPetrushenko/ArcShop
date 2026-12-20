@@ -1,0 +1,44 @@
+# ArcShop config. Categories and items are stored in shop.yml (edited with /shopadmin).
+# Interface and message language: en (default) or ru.
+# Text lives in lang/en.yml and lang/ru.yml; optional override: plugins/ArcShop/lang/<id>.yml
+language: en
+
+gui:
+  main-rows: 3       # main menu height (1-6). 3 rows usually look better
+  filler: true       # gray glass panes in empty main menu slots
+  # How much is bought on Shift+Left click: stack = a full stack of the item
+  bulk-button: true          # "Bulk sell" button in the NPC menu
+
+# Sell without an NPC (handy for aircraft and Sable builds): the "Portable Buyer" item
+sell:
+  enabled: true              # sell window via the "Portable Buyer" item and /sell (works only in sell zones)
+  zones-only: true           # true = only inside sell zones (/sa zone add <radius>); not remotely world-wide
+  price-multiplier: 1.0      # 0.9 = remote selling pays 10% less than an NPC
+  box-material: RECOVERY_COMPASS  # item the buyer is made from (appearance). Chosen without recipes so it cannot be transformed
+  # box display name and lore are in lang/*.yml under sell.box-*
+
+# Dynamic prices. Base prices in shop.yml are the AVERAGE price; the market moves them only within min..max.
+market:
+  enabled: true
+  min-multiplier: 0.02       # price can drop to 2% of average (with heavy selling the item becomes almost worthless)
+  max-multiplier: 3.0        # and rise up to 300% of average
+  curve: exponential         # exponential = price falls/rises smoothly and strongly (recommended); linear = old linear curve with a hard cap
+  elasticity: 1.0            # how strongly price reacts to stock (1.0 = price x2 on an empty market)
+  neutral-band: 0.10         # +-10% of average = "Normal"
+  percent-per-10-stacks: 10  # how many % the price changes when buying or selling 10 STACKS (1 stack barely matters). 0 = old mode using default-target-value
+  default-target-value: 20000  # only when percent-per-10-stacks = 0: target (pcs) = this number / item price
+  min-target: 16
+  max-target: 4096
+  max-stock-multiplier: 20   # how many "norms" of surplus are counted: the bigger, the lower the price can fall on bulk selling
+  surplus-decay-per-day: 0.1 # share of surplus absorbed per day (0.1 = 10%): prices return to average over weeks, not instantly
+  drift-per-day: 0.02        # 2% of the stock target is "consumed" per day: if an item is untouched, it gets more expensive
+  history-points: 24         # how many points on the price chart
+  history-interval-minutes: 60   # how often to record a chart point (24 x 60 min = one day)
+
+commands:
+  # false = command disabled for players. NPC buyers and /sa open (for admins) keep working.
+  shop: true
+  # /prices: same shop, but only viewing prices, shortage/surplus and charts (no buying)
+  prices: true
+  # /sell: sell window from anywhere (works only if sell.enabled: true)
+  sell: false

@@ -1,0 +1,1649 @@
+categories:
+  food:
+    name: '&aЕда'
+    icon:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3955
+      type: GOLDEN_CARROT
+    slot: 11
+    items:
+      '0':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: CARROT
+        buy: 18.0
+        sell: 6.0
+        id: 'a9367a2d'
+        dynamic: true
+        target: -1
+      '1':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: POTATO
+        buy: 18.0
+        sell: 6.0
+        id: '10f5b65e'
+        dynamic: true
+        target: -1
+      '2':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: MELON_SLICE
+        buy: 18.0
+        sell: 6.0
+        id: 'a47d9c67'
+        dynamic: true
+        target: -1
+      '3':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: SWEET_BERRIES
+        buy: 18.0
+        sell: 6.0
+        id: '2cafa802'
+        dynamic: true
+        target: -1
+      '4':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: WHEAT
+        buy: 24.0
+        sell: 8.0
+        id: '3c866c6c'
+        dynamic: true
+        target: -1
+      '5':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: BEETROOT
+        buy: 24.0
+        sell: 8.0
+        id: '4883acf8'
+        dynamic: true
+        target: -1
+      '6':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: PUMPKIN
+        buy: 36.0
+        sell: 12.0
+        id: '43787bd2'
+        dynamic: true
+        target: -1
+      '7':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: FARMERSDELIGHT_ONION
+        buy: 18.0
+        sell: 6.0
+        id: 'f540b98e'
+        dynamic: true
+        target: -1
+      '8':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: FARMERSDELIGHT_TOMATO
+        buy: 24.0
+        sell: 8.0
+        id: '71193606'
+        dynamic: true
+        target: -1
+      '9':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: FARMERSDELIGHT_CABBAGE
+        buy: 24.0
+        sell: 8.0
+        id: '55fb981c'
+        dynamic: true
+        target: -1
+      '10':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: FARMERSDELIGHT_RICE
+        buy: 32.0
+        sell: 10.0
+        id: '71cffd10'
+        dynamic: true
+        target: -1
+      '11':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: FARMERSDELIGHT_CABBAGE_LEAF
+        buy: 12.0
+        sell: 4.0
+        id: '2e607c72'
+        dynamic: true
+        target: -1
+      '12':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: BROWN_MUSHROOM
+        buy: 32.0
+        sell: 10.0
+        id: '75c33dce'
+        dynamic: true
+        target: -1
+      '13':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: FARMERSDELIGHT_BEEF_PATTY
+        buy: 48.0
+        sell: 16.0
+        id: '455d6582'
+        dynamic: true
+        target: -1
+      '14':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: FARMERSDELIGHT_CHICKEN_CUTS
+        buy: 32.0
+        sell: 10.0
+        id: '3003d3a4'
+        dynamic: true
+        target: -1
+      '15':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: FARMERSDELIGHT_COOKED_CHICKEN_CUTS
+        buy: 48.0
+        sell: 16.0
+        id: '84ce1df3'
+        dynamic: true
+        target: -1
+      '16':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: FARMERSDELIGHT_BACON
+        buy: 40.0
+        sell: 14.0
+        id: '0314fb9a'
+        dynamic: true
+        target: -1
+      '17':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: FARMERSDELIGHT_COOKED_BACON
+        buy: 60.0
+        sell: 20.0
+        id: '7008332e'
+        dynamic: true
+        target: -1
+      '18':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: FARMERSDELIGHT_HAM
+        buy: 80.0
+        sell: 26.0
+        id: '69ececfa'
+        dynamic: true
+        target: -1
+      '19':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: FARMERSDELIGHT_SMOKED_HAM
+        buy: 120.0
+        sell: 40.0
+        id: '3fed31d0'
+        dynamic: true
+        target: -1
+      '20':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: RED_MUSHROOM
+        buy: 32.0
+        sell: 10.0
+        id: '6ea29405'
+        dynamic: true
+        target: -1
+  plants:
+    name: '&2Растения и цветы'
+    icon:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3955
+      type: BAMBOO
+    slot: 12
+    items:
+      '0':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: BAMBOO
+        buy: 24.0
+        sell: 8.0
+        id: 'a29f0e22'
+        dynamic: true
+        target: -1
+      '1':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: SUGAR_CANE
+        buy: 32.0
+        sell: 8.0
+        id: 'ae467fc6'
+        dynamic: true
+        target: -1
+      '2':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: WHEAT_SEEDS
+        buy: 12.0
+        sell: 4.0
+        id: '4fbf0242'
+        dynamic: true
+        target: -1
+      '3':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: FARMERSDELIGHT_CABBAGE_SEEDS
+        buy: 24.0
+        sell: 6.0
+        id: '94e8f159'
+        dynamic: true
+        target: -1
+      '4':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: FARMERSDELIGHT_TOMATO_SEEDS
+        buy: 24.0
+        sell: 6.0
+        id: 'd63d187b'
+        dynamic: true
+        target: -1
+      '5':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: FARMERSDELIGHT_RICE_PANICLE
+        buy: 16.0
+        sell: 4.8
+        id: '4bf44c7b'
+        dynamic: true
+        target: -1
+      '6':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: MOSS_BLOCK
+        buy: 2.0
+        sell: 0.7
+        id: '4e873b9e'
+        dynamic: true
+        target: -1
+      '7':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: GLOW_BERRIES
+        buy: 16.0
+        sell: 5.0
+        id: '1e0e93f2'
+        dynamic: true
+        target: -1
+      '8':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: DANDELION
+        buy: 6.0
+        sell: 2.0
+        id: '333b359f'
+        dynamic: true
+        target: -1
+      '9':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: POPPY
+        buy: 6.0
+        sell: 2.0
+        id: '24d05df1'
+        dynamic: true
+        target: -1
+      '10':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: BLUE_ORCHID
+        buy: 6.0
+        sell: 2.0
+        id: 'b524ff23'
+        dynamic: true
+        target: -1
+      '11':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: ALLIUM
+        buy: 6.0
+        sell: 2.0
+        id: '97a0cd79'
+        dynamic: true
+        target: -1
+      '12':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: AZURE_BLUET
+        buy: 6.0
+        sell: 2.0
+        id: '395fa105'
+        dynamic: true
+        target: -1
+      '13':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: RED_TULIP
+        buy: 6.0
+        sell: 2.0
+        id: '6f3dd2bf'
+        dynamic: true
+        target: -1
+      '14':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: ORANGE_TULIP
+        buy: 6.0
+        sell: 2.0
+        id: 'ecdcedd3'
+        dynamic: true
+        target: -1
+      '15':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: WHITE_TULIP
+        buy: 6.0
+        sell: 2.0
+        id: 'f7a9f2ce'
+        dynamic: true
+        target: -1
+      '16':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: PINK_TULIP
+        buy: 6.0
+        sell: 2.0
+        id: '96649675'
+        dynamic: true
+        target: -1
+      '17':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: OXEYE_DAISY
+        buy: 6.0
+        sell: 2.0
+        id: 'b6e58aae'
+        dynamic: true
+        target: -1
+      '18':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: CORNFLOWER
+        buy: 6.0
+        sell: 2.0
+        id: 'dec8ef17'
+        dynamic: true
+        target: -1
+      '19':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: LILY_OF_THE_VALLEY
+        buy: 6.0
+        sell: 2.0
+        id: 'a5b6e40f'
+        dynamic: true
+        target: -1
+      '20':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: SUNFLOWER
+        buy: 12.0
+        sell: 4.0
+        id: '2fb944cf'
+        dynamic: true
+        target: -1
+      '21':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: LILAC
+        buy: 12.0
+        sell: 4.0
+        id: 'f75bfab6'
+        dynamic: true
+        target: -1
+      '22':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: ROSE_BUSH
+        buy: 12.0
+        sell: 4.0
+        id: '27fa8828'
+        dynamic: true
+        target: -1
+      '23':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: PEONY
+        buy: 12.0
+        sell: 4.0
+        id: '59e7d652'
+        dynamic: true
+        target: -1
+      '24':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: TORCHFLOWER
+        buy: 12.0
+        sell: 4.0
+        id: 'ca041f13'
+        dynamic: true
+        target: -1
+      '25':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: PITCHER_PLANT
+        buy: 12.0
+        sell: 4.0
+        id: '0e6386ff'
+        dynamic: true
+        target: -1
+      '26':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: KELP
+        buy: 2.4
+        sell: 0.8
+        id: '02050994'
+        dynamic: true
+        target: -1
+  blocks:
+    name: '&eБлоки'
+    icon:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3955
+      type: GRASS_BLOCK
+    slot: 13
+    items:
+      '0':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: OAK_LOG
+        buy: 2.4
+        sell: 0.8
+        id: 'f2dec3a4'
+        dynamic: true
+        target: -1
+      '1':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: SPRUCE_LOG
+        buy: 2.4
+        sell: 0.8
+        id: '8df5eb89'
+        dynamic: true
+        target: -1
+      '2':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: BIRCH_LOG
+        buy: 2.4
+        sell: 0.8
+        id: '7901965a'
+        dynamic: true
+        target: -1
+      '3':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: ACACIA_LOG
+        buy: 2.4
+        sell: 0.8
+        id: '91c5fab1'
+        dynamic: true
+        target: -1
+      '4':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: DARK_OAK_LOG
+        buy: 2.4
+        sell: 0.8
+        id: '44cc73bb'
+        dynamic: true
+        target: -1
+      '5':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: MANGROVE_LOG
+        buy: 2.4
+        sell: 0.8
+        id: '38d361b4'
+        dynamic: true
+        target: -1
+      '6':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: CHERRY_LOG
+        buy: 2.4
+        sell: 0.8
+        id: '7c1fbb70'
+        dynamic: true
+        target: -1
+      '7':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: JUNGLE_LOG
+        buy: 2.4
+        sell: 0.8
+        id: 'd3c01854'
+        dynamic: true
+        target: -1
+      '8':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: DIRT
+        buy: 1.2
+        sell: 0.4
+        id: 'eeb236f1'
+        dynamic: true
+        target: -1
+      '9':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: SAND
+        buy: 1.2
+        sell: 0.4
+        id: '714c213f'
+        dynamic: true
+        target: -1
+      '10':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: COBBLESTONE
+        buy: 1.2
+        sell: 0.4
+        id: 'de0e893e'
+        dynamic: true
+        target: -1
+      '11':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: NETHERRACK
+        buy: 1.2
+        sell: 0.4
+        id: 'c47085e5'
+        dynamic: true
+        target: -1
+      '12':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: GLASS
+        buy: 4.0
+        sell: 1.2
+        id: '821a7108'
+        dynamic: true
+        target: -1
+      '13':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: TINTED_GLASS
+        buy: 6.0
+        sell: 2.0
+        id: 'e427f415'
+        dynamic: true
+        target: -1
+      '14':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: STONE
+        buy: 2.4
+        sell: 0.8
+        id: '4fec2553'
+        dynamic: true
+        target: -1
+      '15':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: TUFF
+        buy: 2.4
+        sell: 0.8
+        id: '3efe6426'
+        dynamic: true
+        target: -1
+      '16':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: DEEPSLATE
+        buy: 4.8
+        sell: 1.6
+        id: '6265ce46'
+        dynamic: true
+        target: -1
+      '17':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: DIORITE
+        buy: 14.0
+        sell: 1.0
+        id: '5ffe3a8d'
+        dynamic: true
+        target: -1
+      '18':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: GRANITE
+        buy: 14.0
+        sell: 6.0
+        id: 'c9db8ceb'
+        dynamic: true
+        target: -1
+      '19':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: ANDESITE
+        buy: 14.0
+        sell: 2.0
+        id: '21efb469'
+        dynamic: true
+        target: -1
+      '20':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: BASALT
+        buy: 22.0
+        sell: 1.0
+        id: '06fa5742'
+        dynamic: true
+        target: -1
+      '21':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: CALCITE
+        buy: 22.0
+        sell: 10.0
+        id: '1fb815b8'
+        dynamic: true
+        target: -1
+      '22':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: GLOWSTONE
+        buy: 26.0
+        sell: 14.0
+        id: '40e9e51c'
+        dynamic: true
+        target: -1
+      '23':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: CRIMSON_STEM
+        buy: 3.6
+        sell: 1.2
+        id: '53cfec37'
+        dynamic: true
+        target: -1
+      '24':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: WARPED_STEM
+        buy: 3.6
+        sell: 1.2
+        id: '58150dcb'
+        dynamic: true
+        target: -1
+  ores:
+    name: '&bРуды и минералы'
+    icon:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3955
+      type: DIAMOND
+    slot: 14
+    items:
+      '0':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: ANCIENT_DEBRIS
+        buy: 4000.0
+        sell: 400.0
+        id: '1d99ae98'
+        dynamic: true
+        target: -1
+      '1':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: DIAMOND
+        buy: 48.0
+        sell: 16.0
+        id: '1db33e46'
+        dynamic: true
+        target: -1
+      '2':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: LAPIS_LAZULI
+        buy: 12.0
+        sell: 4.0
+        id: '89e0332e'
+        dynamic: true
+        target: -1
+      '3':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: EMERALD
+        buy: 24.0
+        sell: 8.0
+        id: '840d48e4'
+        dynamic: true
+        target: -1
+      '4':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: IRON_INGOT
+        buy: 24.0
+        sell: 8.0
+        id: '5f829a5f'
+        dynamic: true
+        target: -1
+      '5':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: GOLD_INGOT
+        buy: 21.0
+        sell: 7.0
+        id: 'fd745859'
+        dynamic: true
+        target: -1
+      '6':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: COPPER_INGOT
+        buy: 15.0
+        sell: 5.0
+        id: '3eef8032'
+        dynamic: true
+        target: -1
+      '7':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: COAL
+        buy: 9.0
+        sell: 3.0
+        id: 'b645f8ef'
+        dynamic: true
+        target: -1
+      '8':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: QUARTZ
+        buy: 12.0
+        sell: 4.0
+        id: '3ab64835'
+        dynamic: true
+        target: -1
+      '9':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: CREATE_RAW_ZINC
+        buy: 12.0
+        sell: 4.0
+        id: '07b929e3'
+        dynamic: true
+        target: -1
+      '10':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: CREATE_ZINC_INGOT
+        buy: 18.0
+        sell: 6.0
+        id: 'fd8ea075'
+        dynamic: true
+        target: -1
+      '11':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: CREATE_ANDESITE_ALLOY
+        buy: 24.0
+        sell: 8.0
+        id: '87d0ff57'
+        dynamic: true
+        target: -1
+      '12':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: CREATE_BRASS_INGOT
+        buy: 36.0
+        sell: 12.0
+        id: '6330a555'
+        dynamic: true
+        target: -1
+      '13':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: CHARCOAL
+        buy: 6.0
+        sell: 2.0
+        id: '9b8e68d3'
+        dynamic: true
+        target: -1
+      '14':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: EXPERIENCE_BOTTLE
+        buy: 30.0
+        sell: 10.0
+        id: '8840290b'
+        dynamic: true
+        target: -1
+      '15':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: REDSTONE
+        buy: 9.0
+        sell: 3.0
+        id: 'd8a30226'
+        dynamic: true
+        target: -1
+  drops_misc:
+    name: '&cДропы и сырьё'
+    icon:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3955
+      type: GUNPOWDER
+    slot: 15
+    items:
+      '0':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: BONE
+        buy: 12.0
+        sell: 4.0
+        id: '775935ff'
+        dynamic: true
+        target: -1
+      '1':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: SLIME_BALL
+        buy: 20.0
+        sell: 6.0
+        id: '2ef32d3c'
+        dynamic: true
+        target: -1
+      '2':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: LEATHER
+        buy: 9.0
+        sell: 3.0
+        id: 'de8bb143'
+        dynamic: true
+        target: -1
+      '3':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: BLAZE_POWDER
+        buy: 40.0
+        sell: 12.0
+        id: 'd412a69d'
+        dynamic: true
+        target: -1
+      '4':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: MAGMA_CREAM
+        buy: 24.0
+        sell: 8.0
+        id: '37888689'
+        dynamic: true
+        target: -1
+      '5':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: ROTTEN_FLESH
+        buy: 1.2
+        sell: 0.4
+        id: 'a8230ef9'
+        dynamic: true
+        target: -1
+      '6':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: SPIDER_EYE
+        buy: 9.0
+        sell: 3.0
+        id: '46bf3c62'
+        dynamic: true
+        target: -1
+      '7':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: GUNPOWDER
+        buy: 18.0
+        sell: 6.0
+        id: 'f507c3c8'
+        dynamic: true
+        target: -1
+      '8':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: STRING
+        buy: 6.0
+        sell: 2.0
+        id: 'adb1ab32'
+        dynamic: true
+        target: -1
+      '9':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: FEATHER
+        buy: 6.0
+        sell: 2.0
+        id: 'd31fd712'
+        dynamic: true
+        target: -1
+      '10':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: FLINT
+        buy: 12.0
+        sell: 4.0
+        id: '7007e070'
+        dynamic: true
+        target: -1
+  decor:
+    name: '&dДекор'
+    icon:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3955
+      type: WHITE_WOOL
+    slot: 10
+    items:
+      '0':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: BRICK
+        buy: 6.0
+        sell: 2.0
+        id: 'b65400d9'
+        dynamic: true
+        target: -1
+      '1':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: WHITE_WOOL
+        buy: 4.5
+        sell: 1.5
+        id: 'd844647b'
+        dynamic: true
+        target: -1
+      '2':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: ORANGE_WOOL
+        buy: 4.5
+        sell: 1.5
+        id: 'eaffcc3a'
+        dynamic: true
+        target: -1
+      '3':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: MAGENTA_WOOL
+        buy: 4.5
+        sell: 1.5
+        id: 'b8ed1ba6'
+        dynamic: true
+        target: -1
+      '4':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: LIGHT_BLUE_WOOL
+        buy: 4.5
+        sell: 1.5
+        id: 'd52e7aaa'
+        dynamic: true
+        target: -1
+      '5':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: YELLOW_WOOL
+        buy: 4.5
+        sell: 1.5
+        id: '3f845e65'
+        dynamic: true
+        target: -1
+      '6':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: LIME_WOOL
+        buy: 4.5
+        sell: 1.5
+        id: '07bf8d58'
+        dynamic: true
+        target: -1
+      '7':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: PINK_WOOL
+        buy: 4.5
+        sell: 1.5
+        id: '2ad3e5e7'
+        dynamic: true
+        target: -1
+      '8':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: GRAY_WOOL
+        buy: 4.5
+        sell: 1.5
+        id: '35b58d83'
+        dynamic: true
+        target: -1
+      '9':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: LIGHT_GRAY_WOOL
+        buy: 4.5
+        sell: 1.5
+        id: 'cf151915'
+        dynamic: true
+        target: -1
+      '10':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: CYAN_WOOL
+        buy: 4.5
+        sell: 1.5
+        id: '609172d3'
+        dynamic: true
+        target: -1
+      '11':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: PURPLE_WOOL
+        buy: 4.5
+        sell: 1.5
+        id: '52d1a2e8'
+        dynamic: true
+        target: -1
+      '12':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: BLUE_WOOL
+        buy: 4.5
+        sell: 1.5
+        id: 'daed05f1'
+        dynamic: true
+        target: -1
+      '13':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: BROWN_WOOL
+        buy: 4.5
+        sell: 1.5
+        id: 'e91801e1'
+        dynamic: true
+        target: -1
+      '14':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: GREEN_WOOL
+        buy: 4.5
+        sell: 1.5
+        id: '33e68c06'
+        dynamic: true
+        target: -1
+      '15':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: RED_WOOL
+        buy: 4.5
+        sell: 1.5
+        id: '062c6551'
+        dynamic: true
+        target: -1
+      '16':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: BLACK_WOOL
+        buy: 4.5
+        sell: 1.5
+        id: 'ef85a4d9'
+        dynamic: true
+        target: -1
+      '17':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: TERRACOTTA
+        buy: 4.8
+        sell: 1.6
+        id: 'a2634586'
+        dynamic: true
+        target: -1
+      '18':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: WHITE_TERRACOTTA
+        buy: 6.0
+        sell: 2.0
+        id: '7c32ce9b'
+        dynamic: true
+        target: -1
+      '19':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: ORANGE_TERRACOTTA
+        buy: 6.0
+        sell: 2.0
+        id: '7a2775cf'
+        dynamic: true
+        target: -1
+      '20':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: MAGENTA_TERRACOTTA
+        buy: 6.0
+        sell: 2.0
+        id: '94e4cfbd'
+        dynamic: true
+        target: -1
+      '21':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: LIGHT_BLUE_TERRACOTTA
+        buy: 6.0
+        sell: 2.0
+        id: 'c4fdc5e1'
+        dynamic: true
+        target: -1
+      '22':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: YELLOW_TERRACOTTA
+        buy: 6.0
+        sell: 2.0
+        id: '45f7c2a3'
+        dynamic: true
+        target: -1
+      '23':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: LIME_TERRACOTTA
+        buy: 6.0
+        sell: 2.0
+        id: '40c8d6c9'
+        dynamic: true
+        target: -1
+      '24':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: PINK_TERRACOTTA
+        buy: 6.0
+        sell: 2.0
+        id: '4409d0f3'
+        dynamic: true
+        target: -1
+      '25':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: GRAY_TERRACOTTA
+        buy: 6.0
+        sell: 2.0
+        id: 'bd1fc509'
+        dynamic: true
+        target: -1
+      '26':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: LIGHT_GRAY_TERRACOTTA
+        buy: 6.0
+        sell: 2.0
+        id: 'bd58a86c'
+        dynamic: true
+        target: -1
+      '27':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: CYAN_TERRACOTTA
+        buy: 6.0
+        sell: 2.0
+        id: 'b12b1442'
+        dynamic: true
+        target: -1
+      '28':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: PURPLE_TERRACOTTA
+        buy: 6.0
+        sell: 2.0
+        id: 'b6faca9e'
+        dynamic: true
+        target: -1
+      '29':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: BLUE_TERRACOTTA
+        buy: 6.0
+        sell: 2.0
+        id: '7e134a32'
+        dynamic: true
+        target: -1
+      '30':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: BROWN_TERRACOTTA
+        buy: 6.0
+        sell: 2.0
+        id: '6a9f383d'
+        dynamic: true
+        target: -1
+      '31':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: GREEN_TERRACOTTA
+        buy: 6.0
+        sell: 2.0
+        id: '86b62c99'
+        dynamic: true
+        target: -1
+      '32':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: RED_TERRACOTTA
+        buy: 6.0
+        sell: 2.0
+        id: '7bef450d'
+        dynamic: true
+        target: -1
+      '33':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: BLACK_TERRACOTTA
+        buy: 6.0
+        sell: 2.0
+        id: 'df7511c7'
+        dynamic: true
+        target: -1
+      '34':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: REDSTONE_LAMP
+        buy: 84.0
+        sell: 28.0
+        id: 'bb97ceaf'
+        dynamic: true
+        target: -1
+      '35':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: LANTERN
+        buy: 18.0
+        sell: 6.0
+        id: '4d894089'
+        dynamic: true
+        target: -1
+  dyes:
+    name: '&5Красители'
+    icon:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3955
+      type: RED_DYE
+    slot: 16
+    items:
+      '0':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: WHITE_DYE
+        buy: 6.0
+        sell: 2.0
+        id: 'c1fe5924'
+        dynamic: true
+        target: -1
+      '1':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: ORANGE_DYE
+        buy: 6.0
+        sell: 2.0
+        id: 'd68f75a1'
+        dynamic: true
+        target: -1
+      '2':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: MAGENTA_DYE
+        buy: 6.0
+        sell: 2.0
+        id: 'c907229d'
+        dynamic: true
+        target: -1
+      '3':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: LIGHT_BLUE_DYE
+        buy: 6.0
+        sell: 2.0
+        id: 'cf3d2c1c'
+        dynamic: true
+        target: -1
+      '4':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: YELLOW_DYE
+        buy: 6.0
+        sell: 2.0
+        id: '993bcd79'
+        dynamic: true
+        target: -1
+      '5':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: LIME_DYE
+        buy: 6.0
+        sell: 2.0
+        id: '25d6e000'
+        dynamic: true
+        target: -1
+      '6':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: PINK_DYE
+        buy: 6.0
+        sell: 2.0
+        id: 'c8dc3f99'
+        dynamic: true
+        target: -1
+      '7':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: GRAY_DYE
+        buy: 6.0
+        sell: 2.0
+        id: '07c413f7'
+        dynamic: true
+        target: -1
+      '8':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: LIGHT_GRAY_DYE
+        buy: 6.0
+        sell: 2.0
+        id: '6c9f3252'
+        dynamic: true
+        target: -1
+      '9':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: CYAN_DYE
+        buy: 6.0
+        sell: 2.0
+        id: '17122ea4'
+        dynamic: true
+        target: -1
+      '10':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: PURPLE_DYE
+        buy: 6.0
+        sell: 2.0
+        id: '9a0846d1'
+        dynamic: true
+        target: -1
+      '11':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: BLUE_DYE
+        buy: 9.0
+        sell: 3.0
+        id: 'd95a4aa1'
+        dynamic: true
+        target: -1
+      '12':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: BROWN_DYE
+        buy: 6.0
+        sell: 2.0
+        id: '0945660a'
+        dynamic: true
+        target: -1
+      '13':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: GREEN_DYE
+        buy: 6.0
+        sell: 2.0
+        id: '0516940e'
+        dynamic: true
+        target: -1
+      '14':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: RED_DYE
+        buy: 6.0
+        sell: 2.0
+        id: 'cae0e42d'
+        dynamic: true
+        target: -1
+      '15':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: BLACK_DYE
+        buy: 6.0
+        sell: 2.0
+        id: '575f9c0e'
+        dynamic: true
+        target: -1
+      '16':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: INK_SAC
+        buy: 9.0
+        sell: 3.0
+        id: '28bc6316'
+        dynamic: true
+        target: -1
+      '17':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: GLOW_INK_SAC
+        buy: 18.0
+        sell: 6.0
+        id: '5e1826fa'
+        dynamic: true
+        target: -1
+  secret:
+    name: '&c&kСекрет'
+    icon:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3955
+      type: RECOVERY_COMPASS
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"Переносной скупщик","italic":false,"color":"gold"}]}'
+        lore:
+        - '{"text":"","extra":[{"text":"ПКМ по сундуку: продать его содержимое (с подтверждением).","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"gray","bold":false}]}'
+        - '{"text":"","extra":[{"text":"ПКМ в воздух: окно продажи.","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"gray","bold":false}]}'
+        - '{"text":"","extra":[{"text":"Работает только в зоне продажи.","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false}]}'
+        - '{"text":"","extra":[{"text":"Ставить как блок нельзя.","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false}]}'
+        - '{"text":"","extra":[{"text":"НЕЛЬЗЯ хранить в сундуках и хранилищах!","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"red","bold":false}]}'
+        - '{"text":"","extra":[{"text":"Не выбрасывайте: предмет вернётся в инвентарь.","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"red","bold":false}]}'
+        max-stack-size: 1
+        PublicBukkitValues: |-
+          {
+              "arcshop:sellbox": 1b
+          }
+    slot: 26
+    items:
+      '0':
+        item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: RECOVERY_COMPASS
+          meta:
+            ==: ItemMeta
+            meta-type: UNSPECIFIC
+            display-name: '{"text":"","extra":[{"text":"Переносной скупщик","italic":false,"color":"gold"}]}'
+            lore:
+            - '{"text":"","extra":[{"text":"ПКМ по сундуку: продать его содержимое (с подтверждением).","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"gray","bold":false}]}'
+            - '{"text":"","extra":[{"text":"ПКМ в воздух: окно продажи.","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"gray","bold":false}]}'
+            - '{"text":"","extra":[{"text":"Работает только в зоне продажи.","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false}]}'
+            - '{"text":"","extra":[{"text":"Ставить как блок нельзя.","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false}]}'
+            - '{"text":"","extra":[{"text":"НЕЛЬЗЯ хранить в сундуках и хранилищах!","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"red","bold":false}]}'
+            - '{"text":"","extra":[{"text":"Не выбрасывайте: предмет вернётся в инвентарь.","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"red","bold":false}]}'
+            max-stack-size: 1
+            PublicBukkitValues: |-
+              {
+                  "arcshop:sellbox": 1b
+              }
+        buy: 50000.0
+        sell: -1.0
+        id: '09a9f4d5'
+        dynamic: false
+        target: -1
+
+

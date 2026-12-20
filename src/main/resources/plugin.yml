@@ -1,0 +1,34 @@
+name: ArcShop
+version: ${project.version}
+main: com.arcshop.ArcShop
+api-version: '1.21'
+softdepend: [Vault, Essentials]
+description: Configurable GUI shop (supports modded items on Arclight), economy via EssentialsX/Vault
+commands:
+  shop:
+    description: Open the shop (use /shop search <text> to search)
+    aliases: [arcshop, ashop]
+    permission: arcshop.use
+  prices:
+    description: View market prices (use /prices search <text> to search)
+    aliases: [price, shopprices]
+    permission: arcshop.prices
+  sell:
+    description: Sell items from anywhere
+    aliases: [sellgui]
+    permission: arcshop.sell
+  shopadmin:
+    description: Manage the shop (try /sa help)
+    aliases: [sa, shopedit]
+    permission: arcshop.admin
+permissions:
+  arcshop.use:
+    default: true
+  arcshop.prices:
+    default: true
+  arcshop.sell:
+    default: true
+  arcshop.sellbox:
+    default: true
+  arcshop.admin:
+    default: op
