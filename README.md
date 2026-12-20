@@ -37,3 +37,7 @@ mvn clean package
 
 - [Памятка администратора](ADMIN_PROMPT.md) — настройка категорий, товаров, NPC, рынка и зон.
 - [Полное описание и таблицы команд](modrinth/description.md).
+
+## Лицензия
+
+MIT — см. [LICENSE](LICENSE).
