@@ -1,43 +1,43 @@
 # ArcShop
 
-Настраиваемый GUI-магазин для Paper / Spigot / Arclight 1.21+ (Java 21): категории, покупка и продажа, динамические цены, поиск, NPC-скупщики, зоны продажи и поддержка модовых предметов.
+A configurable GUI shop for Paper / Spigot / Arclight 1.21+ (Java 21): categories, buying and selling, dynamic prices, search, NPC buyers, sell zones and modded item support.
 
-## Возможности
+## Features
 
-- Категории и товары с отдельными ценами покупки и продажи.
-- Динамические цены: зависят от спроса, предложения и запаса, сохраняются между перезапусками.
-- Режим просмотра цен `/prices` со статусами дефицита/избытка и графиком.
-- Поиск по названию, ID предмета и категории: `/shop search <запрос>`.
-- NPC-скупщики, переносной скупщик и зоны продажи.
-- Поддержка предметов из модов (включая NBT) на Arclight и обычных серверах.
-- Русская и английская локализации (`language: en|ru`).
+- Categories and items with separate buy and sell prices.
+- Dynamic prices driven by demand, supply and stock, persisted across restarts.
+- Price viewer `/prices` with shortage/surplus statuses and a chart.
+- Search by item name, item ID and category: `/shop search <query>`.
+- NPC buyers, a portable buyer and sell zones.
+- Support for modded items (including NBT) on Arclight and regular servers.
+- Russian and English localizations (`language: en|ru`).
 
-## Требования
+## Requirements
 
-- Paper, Spigot или Arclight 1.21+, Java 21.
-- Vault и экономический плагин (например, EssentialsX) для покупки и продажи. Без экономики магазин и `/prices` запускаются, но транзакции недоступны.
+- Paper, Spigot or Arclight 1.21+, Java 21.
+- Vault and an economy plugin (for example, EssentialsX) for buying and selling. Without an economy, the shop and `/prices` still start, but transactions are unavailable.
 
-## Сборка
+## Building
 
-Нужны JDK 21 и Maven 3.9+:
+Requires JDK 21 and Maven 3.9+:
 
 ```bash
 mvn clean package
 ```
 
-Готовый файл: `target/ArcShop-1.4.1.jar`.
+The output file is `target/ArcShop-1.4.1.jar`.
 
-## Установка
+## Installation
 
-1. Положите `ArcShop-1.4.1.jar` в `plugins/` сервера.
-2. Установите Vault и экономический плагин, если нужна торговля.
-3. Запустите сервер и проверьте магазин командой `/shop`.
+1. Place `ArcShop-1.4.1.jar` in the server's `plugins/` folder.
+2. Install Vault and an economy plugin if you want trading.
+3. Start the server and open the shop with `/shop`.
 
-## Документация
+## Documentation
 
-- [Памятка администратора](ADMIN_PROMPT.md) — настройка категорий, товаров, NPC, рынка и зон.
-- [Полное описание и таблицы команд](modrinth/description.md).
+- [Administrator guide](ADMIN_PROMPT.md) — configuring categories, items, NPCs, the market and sell zones.
+- [Full description and command reference](modrinth/description.md).
 
-## Лицензия
+## License
 
-MIT — см. [LICENSE](LICENSE).
+MIT — see [LICENSE](LICENSE).
